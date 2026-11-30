@@ -6,9 +6,9 @@
   "date_start": "2026-12-07",
   "date_end": null,
   "date_precision": "day",
-  "start_time": "19:30",
-  "end_time": "21:30",
-  "venue": "請特別注意！摩茲工寮已經搬遷到臺北市中正區重慶南路一段 99 號 11 樓 1105 室(鄰近二二八和平公園)",
+  "start_time": "18:30",
+  "end_time": "21:00",
+  "venue": "TomTom Taipei Office(100台北市忠孝西路一段66號32樓)",
   "address": null,
   "signup_url": null,
   "notes_url": null,
@@ -17,15 +17,17 @@
   "host": null,
   "sub_sessions": [],
   "fields": {
-    "時間": "2026-12-7 (一) 19:30-21:30",
-    "地點": "請特別注意！摩茲工寮已經搬遷到臺北市中正區重慶南路一段 99 號 11 樓 1105 室(鄰近二二八和平公園)"
+    "地點": "TomTom Taipei Office(100台北市忠孝西路一段66號32樓)",
+    "時間": "2026-12-7 (一) 18:30-21:00"
   },
-  "links": [],
+  "links": [
+    "https://g0v.social/@wikidatataiwan/117698442434467408"
+  ],
   "description": [
-    "免報名、自由入場"
+    "特別注意本次活動地點不在摩茲工寮，活動也提前自 18:30 開始"
   ],
   "month_section": "2026-12",
-  "raw": "12/7 OpenStreetMap x Wikidata 月聚會 #95\n- 時間：2026-12-7 (一) 19:30-21:30\n- 地點：請特別注意！摩茲工寮已經搬遷到臺北市中正區重慶南路一段 99 號 11 樓 1105 室(鄰近二二八和平公園)\n- 免報名、自由入場",
+  "raw": "12/7 OpenStreetMap x Wikidata 月聚會 #95\n- 地點：TomTom Taipei Office(100台北市忠孝西路一段66號32樓)\n- 時間：2026-12-7 (一) 18:30-21:00\n- 特別注意本次活動地點不在摩茲工寮，活動也提前自 18:30 開始\n- https://g0v.social/@wikidatataiwan/117698442434467408",
   "warnings": [],
   "first_seen": "2025-11-27",
   "in_source": true,
