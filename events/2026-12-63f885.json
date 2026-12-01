@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-63f885",
+  "source": "jothon-hackmd",
+  "source_url": "https://g0v.hackmd.io/@jothon/event",
+  "title": "wikidatatw.kktix.cc/events/ami2026",
+  "date_start": null,
+  "date_end": null,
+  "date_precision": "month",
+  "start_time": null,
+  "end_time": null,
+  "venue": null,
+  "address": null,
+  "signup_url": null,
+  "notes_url": null,
+  "page_url": null,
+  "online_url": null,
+  "host": null,
+  "sub_sessions": [],
+  "fields": {},
+  "links": [],
+  "description": [],
+  "month_section": "2026-12",
+  "raw": "wikidatatw.kktix.cc/events/ami2026",
+  "warnings": [
+    "沒有日期，只知道月份；不會放進訂閱日曆"
+  ],
+  "first_seen": "2026-12-01",
+  "in_source": true,
+  "removed_from_source": null
+}

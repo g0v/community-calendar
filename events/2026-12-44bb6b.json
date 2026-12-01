@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-44bb6b",
+  "source": "jothon-hackmd",
+  "source_url": "https://g0v.hackmd.io/@jothon/event",
+  "title": "2026 阿美語 Wikidata 人工智慧應用辭彙表發表會",
+  "date_start": null,
+  "date_end": null,
+  "date_precision": "month",
+  "start_time": "13:30",
+  "end_time": "17:00",
+  "venue": "臺北市重慶南路三段2號2樓",
+  "address": null,
+  "signup_url": null,
+  "notes_url": null,
+  "page_url": null,
+  "online_url": null,
+  "host": null,
+  "sub_sessions": [],
+  "fields": {
+    "時間": "12/06 週日下午 1:30-5:00",
+    "地點": "臺北市重慶南路三段2號2樓",
+    "報名網址": ""
+  },
+  "links": [],
+  "description": [
+    "第一份阿美語的人工智慧詞彙表即將發"
+  ],
+  "month_section": "2026-12",
+  "raw": "2026 阿美語 Wikidata 人工智慧應用辭彙表發表會\n- 第一份阿美語的人工智慧詞彙表即將發\n- 時間：12/06 週日下午 1:30-5:00\n- 地點：臺北市重慶南路三段2號2樓\n- 報名網址：",
+  "warnings": [
+    "沒有日期，只知道月份；不會放進訂閱日曆"
+  ],
+  "first_seen": "2026-12-01",
+  "in_source": true,
+  "removed_from_source": null
+}
