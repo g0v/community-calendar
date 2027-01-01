@@ -31,6 +31,6 @@
     "沒有日期，只知道月份；不會放進訂閱日曆"
   ],
   "first_seen": "2026-12-01",
-  "in_source": true,
-  "removed_from_source": null
+  "in_source": false,
+  "removed_from_source": "2027-01-01"
 }
